@@ -1,6 +1,7 @@
 name = "tmdb-embed-api"
 main = "src/index.ts"
 compatibility_date = "2026-12-25"
+compatibility_flags = ["nodejs_compat"]
 
 [[containers]]
 class_name = "Backend"
